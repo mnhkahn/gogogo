@@ -1,5 +1,7 @@
 # gogogo
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](https://github.com/the-shop/mitnc)
+
 ### app
 
 A simple web framework compatible with `net/http`.
